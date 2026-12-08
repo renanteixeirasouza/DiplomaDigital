@@ -1,26 +1,55 @@
-# DiplomaDigital
-Modelo conceitual das relações do diploma digital brasileiro
+# Modelo conceitual das relações do diploma digital brasileiro
 
-Este repositório disponibiliza o modelo conceitual completo das relações do diploma digital brasileiro. O modelo foi elaborado a partir da análise dos documentos normativos e técnicos e dos esquemas XSD da versão 1.05, tendo como principal referência o arquivo leiauteDiplomaDigital_v1.05.xsd. Sua finalidade é explicitar entidades, tipos, atributos, relações, restrições e cardinalidades associados à emissão, ao registro e à verificação do diploma digital.
+Este repositório apresenta um diagrama das estruturas e dos encadeamentos de informação do diploma digital brasileiro, elaborado a partir da análise documental dos esquemas XSD da versão 1.05, com referência ao arquivo `leiauteDiplomaDigital_v1.05.xsd`. O material permite acompanhar os vínculos entre o documento, o diplomado, o curso, as instituições emissora e registradora e as informações de registro.
 
-# Principais encadeamentos
+**Comece por este guia e, em seguida, consulte o diagrama em PDF.** A visão geral orienta a localização dos componentes; os rótulos, as relações e as multiplicidades devem ser examinados com ampliação.
 
-O núcleo do modelo é organizado por TInfDiploma, estrutura que reúne as informações centrais do diploma e estabelece os vínculos com os diferentes fluxos representados. A partir desse núcleo, destacam-se os seguintes encadeamentos:
+## Acessar o diagrama
 
-Documento e núcleo informacional: TDiploma → TInfDiploma. Esse encadeamento relaciona o documento digital à estrutura responsável por organizar suas informações e dependências principais.
+| Ação | Acesso |
+| --- | --- |
+| Visualizar no GitHub | [Abrir o diagrama completo em PDF](digrama_vpp_diploma.pdf) |
+| Baixar o arquivo | [Baixar o PDF para leitura com ampliação](https://github.com/renanteixeirasouza/DiplomaDigital/raw/refs/heads/main/digrama_vpp_diploma.pdf) |
+| Consultar a versão de referência | [PDF no commit a74db4c](https://github.com/renanteixeirasouza/DiplomaDigital/blob/a74db4c23f102a7210c439950bd0cd1caee7d884/digrama_vpp_diploma.pdf) |
 
-Dados do diploma: TInfDiploma relaciona-se com TDadosDiploma, TDadosDiplomaNSF e TDadosDiplomaPorDecisaoJudicial. Essas estruturas representam as variações previstas para os dados de emissão e mantêm relações com o diplomado, o curso, a instituição emissora e os demais componentes exigidos em cada situação.
+**Para uma leitura detalhada, recomenda-se baixar o PDF e abri-lo em um leitor com ferramentas de zoom e deslocamento da página.** O diagrama ocupa uma página em orientação horizontal. Na opção “ajustar à página”, os textos ficam pequenos; amplie a região de interesse e acompanhe as conexões entre os blocos. Se o navegador abrir o arquivo em vez de baixá-lo, use o botão de download do visualizador.
 
-Dados do registro: TInfDiploma também se relaciona com TDadosRegistro, TDadosRegistroNSF e TDadosRegistroPorDecisaoJudicial. Esses tipos organizam as informações referentes à instituição registradora, ao livro de registro e aos elementos necessários à identificação e à rastreabilidade do registro acadêmico.
+## Percurso sugerido de leitura
 
-Diplomado, curso e instituição emissora: os dados do diploma articulam TDadosDiplomado, TDadosCurso e TDadosIesEmissora, além das variações específicas previstas nos esquemas. Esse encadeamento representa a relação entre o titular do diploma, a formação concluída e a instituição responsável por sua emissão.
+1. **Localize o documento e seu núcleo informacional.** Comece por `TDiploma` e por sua ligação `infDiploma` com `TInfDiploma`, na região central do diagrama.
+2. **Examine os dados do diploma.** A partir de `TInfDiploma`, acompanhe `DadosDiploma` até `TDadosDiploma_attrs`. Nesse bloco, identifique os vínculos com `TDadosDiplomado_attrs`, `TDadosCurso` e `TDadosIesEmissora`: titular, formação e instituição emissora.
+3. **Examine os dados do registro.** Retorne a `TInfDiploma` e siga `DadosRegistro` até `TDadosRegistro`. Observe os componentes `IesRegistradora` e `LivroRegistro` e os tipos associados. Nos blocos de livro de registro, localize números, datas, processo e responsável.
+4. **Compare as variantes.** Examine separadamente os blocos cujos nomes incluem `NSF` e `PorDecisaoJudicial`. Compare os atributos e vínculos apresentados em cada estrutura, sem pressupor que todas as variantes se apliquem simultaneamente ao mesmo diploma.
+5. **Consulte os tipos de apoio.** Acompanhe, conforme a dúvida de leitura, os componentes de assinantes, identificação, endereço, atos regulatórios e valores enumerados.
 
-Instituição registradora e livro de registro: os dados de registro relacionam-se com TDadosIesRegistradora, TLivroRegistro e TLivroRegistroNSF. Essas relações organizam os elementos institucionais e documentais utilizados para registrar e individualizar o diploma.
+Esse percurso é uma orientação para explorar o desenho, não uma sequência de execução de um sistema nem um fluxo obrigatório de emissão ou registro.
 
-Situações decorrentes de decisão judicial: TDadosDiplomaPorDecisaoJudicial e TDadosRegistroPorDecisaoJudicial incorporam relações com informações e declarações referentes ao processo judicial. Esses elementos distinguem esse fluxo das demais formas de emissão e registro previstas no modelo.
+## Como interpretar a notação
 
-Assinatura e segurança: as estruturas de diploma e registro relacionam-se com o módulo TAssinantes e com o componente TSeguranca. Esse encadeamento reúne os elementos empregados na identificação dos responsáveis e na representação dos requisitos de assinatura e segurança do documento digital.
+| Elemento visual | Orientação de leitura |
+| --- | --- |
+| Bloco com um nome de tipo | Identifica uma estrutura representada no modelo. Muitos nomes começam com `T` e retomam a nomenclatura dos esquemas analisados. |
+| Expressão como `DadosCurso : TDadosCurso` | Apresenta o nome do componente à esquerda e seu tipo à direita dos dois-pontos. |
+| Linha com rótulo | Permite acompanhar a ligação entre os blocos. Leia o rótulo e os extremos da conexão; sua posição no desenho não define uma ordem temporal. |
+| Multiplicidade `1` | Uma ocorrência na relação em que a indicação aparece. |
+| Multiplicidade `0..1` | Nenhuma ou uma ocorrência. |
+| Multiplicidade `0..*` | Nenhuma, uma ou várias ocorrências. |
+| Marcador `<<enumeration>>` | Reúne valores enumerados, como os apresentados para modalidade, grau ou título conferido. |
+| Marcadores `<<complexType>>` e `<<simpleType>>` | São rótulos presentes na representação dos tipos. Para determinar sua definição normativa, consulte o esquema XSD de origem. |
+| Prefixo `@` | Sinaliza atributos XML nos pontos em que essa convenção é utilizada no desenho, como em `@id` e `@ambiente`. |
 
-Em conjunto, esses encadeamentos tornam explícita a organização estrutural encontrada nos esquemas XSD e permitem acompanhar como as informações acadêmicas, institucionais, registrais e documentais se relacionam. As setas e cardinalidades do diagrama devem ser interpretadas como representação das relações e restrições identificadas durante a conceitualização do domínio.
+As cores auxiliam a localização visual dos blocos. Este guia não lhes atribui um significado normativo. Quando uma multiplicidade ou convenção não estiver explícita, não a deduza apenas da cor, da direção da seta ou da proximidade dos elementos.
 
-O modelo constitui uma síntese conceitual e estrutural do recorte analisado. Portanto, não corresponde a uma ontologia operacional implementada, não apresenta formalização em RDF ou OWL e não demonstra que a interoperabilidade semântica entre sistemas tenha sido efetivamente alcançada. Sua contribuição consiste em oferecer uma base explícita e rastreável para etapas posteriores de formalização, implementação e validação.
+## Escopo e limites de interpretação
+
+O diagrama registra uma representação conceitual e estrutural do recorte documental analisado. Ele pode apoiar a identificação de componentes e o exame de suas relações, mas **não substitui os esquemas XSD e a documentação normativa correspondentes**.
+
+Este arquivo não é uma ontologia operacional em RDF/OWL, um validador de documentos XML ou uma ferramenta de verificação de assinaturas digitais. Sua disponibilização, por si só, não demonstra interoperabilidade entre sistemas ou validade jurídica de diplomas.
+
+A referência à versão 1.05 delimita a base documental do modelo; não significa que o desenho represente a versão normativa mais recente. A leitura deve considerar os rótulos e as particularidades do arquivo disponibilizado, sem presumir que o desenho tenha sido submetido a validação formal de todas as suas convenções.
+
+## Arquivo disponibilizado
+
+- [`digrama_vpp_diploma.pdf`](digrama_vpp_diploma.pdf): diagrama conceitual para consulta e download. O nome original foi preservado para manter a compatibilidade dos links existentes.
+
+Para direcionar leitores de um artigo, prefira o endereço desta página de apresentação. Para identificar exatamente a versão consultada, registre também o link permanente do PDF, associado ao commit correspondente.
