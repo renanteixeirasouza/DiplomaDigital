@@ -4,6 +4,18 @@ Este repositório apresenta um diagrama das estruturas e dos encadeamentos de in
 
 **Comece por este guia e, em seguida, consulte o diagrama em PDF.** A visão geral orienta a localização dos componentes; os rótulos, as relações e as multiplicidades devem ser examinados com ampliação.
 
+## Resumo
+
+Este artigo tem como objetivo apresentar e discutir os fundamentos conceituais, estruturais e arquiteturais necessários ao desenvolvimento de uma ontologia operacional baseada em dados abertos ligados, voltada à representação do domínio dos diplomas digitais emitidos por Instituições de Ensino Superior brasileiras. A obrigatoriedade do diploma digital, instituída pelas Portarias do Ministério da Educação nº 330/2018 e nº 554/2019, evidenciou desafios de interoperabilidade entre sistemas acadêmicos heterogêneos e plataformas governamentais. Embora sua emissão utilize arquivos XML padronizados, essa estrutura não explicita, por si só, os significados e as relações necessários à interoperabilidade semântica. A pesquisa, de natureza qualitativa e exploratório-descritiva, empregou análise documental e as quatro primeiras etapas da OntoForInfoScience. Os resultados compreenderam a sistematização da estrutura e das dependências dos arquivos XML e XSD, um modelo conceitual geral, um modelo conceitual detalhado e um mapeamento preliminar de possíveis correspondências com vocabulários controlados e esquemas de metadados, considerados à luz dos princípios FAIR. Os resultados indicam a viabilidade conceitual e metodológica do desenvolvimento futuro da ontologia, sem demonstrar que a interoperabilidade semântica tenha sido efetivamente alcançada.
+
+**Palavras-chave:** diploma digital; ontologia; web semântica, interoperabilidade, princípios FAIR
+
+## Abstract
+
+This article aims to present and discuss the conceptual, structural, and architectural foundations required for the development of a Linked Open Data–based operational ontology designed to represent the domain of digital diplomas issued by Brazilian higher education institutions. The mandatory adoption of digital diplomas, established by Ministry of Education Ordinances No. 330/2018 and No. 554/2019, highlighted interoperability challenges between heterogeneous academic systems and government platforms. Although digital diplomas are issued using standardized XML files, this structure alone does not make explicit the meanings and relationships required for semantic interoperability. This qualitative, exploratory-descriptive study employed document analysis and the first four stages of OntoForInfoScience. The results comprised the systematization of the structure and dependencies of XML and XSD files, a general conceptual model, a detailed conceptual model, and a preliminary mapping of potential correspondences with controlled vocabularies and metadata schemas, considered in light of the FAIR principles. The results indicate the conceptual and methodological feasibility of the ontology’s future development, without demonstrating that semantic interoperability has been effectively achieved.
+
+**Keywords:** digital diploma, ontology, semantic web, interoperability, FAIR Principles
+
 ## Acessar o diagrama
 
 | Ação | Acesso |
