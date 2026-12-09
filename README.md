@@ -54,6 +54,18 @@ A referência à versão 1.05 delimita a base documental do modelo; não signifi
 
 Para direcionar leitores de um artigo, prefira o endereço desta página de apresentação. Para identificar exatamente a versão consultada, registre também o link permanente do PDF, associado ao commit correspondente.
 
+## Autores
+
+- Renan Teixeira de Souza
+- Henrique Monteiro Cristóvão
+- Daniela Lucas da Silva Lemos
+
+## Como citar
+
+Para citar o artigo associado ao modelo conceitual, utilize a referência:
+
+SOUZA, Renan Teixeira; CRISTOVÃO, Henrique Monteiro; LEMOS, Daniela Lucas da Silva. **Fundamentação para uma ontologia interoperável em dados abertos ligados no domínio dos diplomas digitais de instituições de ensino superior brasileiras**. *Em Questão*, Porto Alegre, v. 33, e-152277, 2027. DOI: [https://doi.org/10.1590/1808-5245.33.15227](https://doi.org/10.1590/1808-5245.33.15227).
+
 ## Licença
 
 O diagrama conceitual e os textos de autoria própria disponibilizados neste repositório estão licenciados sob a [Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br).
