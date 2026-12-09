@@ -53,3 +53,17 @@ A referência à versão 1.05 delimita a base documental do modelo; não signifi
 - [`digrama_vpp_diploma.pdf`](digrama_vpp_diploma.pdf): diagrama conceitual para consulta e download. O nome original foi preservado para manter a compatibilidade dos links existentes.
 
 Para direcionar leitores de um artigo, prefira o endereço desta página de apresentação. Para identificar exatamente a versão consultada, registre também o link permanente do PDF, associado ao commit correspondente.
+
+## Licença
+
+O diagrama conceitual e os textos de autoria própria disponibilizados neste repositório estão licenciados sob a [Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br).
+
+É permitido compartilhar e adaptar esse material, observadas as seguintes condições:
+
+- **Atribuição:** dar o crédito apropriado aos autores, incluir o link da licença e indicar eventuais alterações, sem sugerir endosso dos autores ao uso realizado.
+- **NãoComercial:** não utilizar o material para fins comerciais.
+- **CompartilhaIgual:** distribuir as adaptações sob a mesma licença.
+
+A licença abrange as contribuições autorais deste repositório. Documentos normativos, esquemas XSD e outros materiais de terceiros mencionados permanecem sujeitos às respectivas condições de uso.
+
+Consulte o [texto jurídico da licença](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.pt) para conhecer os termos completos.
